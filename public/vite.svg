@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="31.88" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 257">
+  <defs>
+    <linearGradient id="IconifyId1813088fe1fbc01fb466" x1="-.828%" x2="100.828%" y1="103.566%" y2="-3.566%">
+      <stop offset="0%" stop-color="#42d392"></stop>
+      <stop offset="100%" stop-color="#647eff"></stop>
+    </linearGradient>
+  </defs>
+  <path fill="url(#IconifyId1813088fe1fbc01fb466)" d="M255.153 64.383c-2.901-9.063-8.43-17.153-15.824-23.153c-11.23-9.13-25.53-12.298-39.223-9.13c-13.593 3.129-25.12 11.85-32.613 23.633l-68.73 107.82l-68.73-107.82c-7.493-11.783-19.02-20.503-32.613-23.633c-13.693-3.168-27.993.001-39.223 9.13c-7.394 6-12.923 14.09-15.824 23.153C-2.48 72.933.24 83.263 5.39 91.683l113.36 160.32c3.572 5.05 9.013 8.34 15.07 8.34c6.057 0 11.498-3.29 15.07-8.34l113.36-160.32c5.15-8.42 7.87-18.75 5.253-27.3Z"></path>
+</svg>
